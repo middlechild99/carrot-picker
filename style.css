@@ -1,0 +1,58 @@
+body{
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+
+.containWrapper{
+    margin-top:8%;
+    display: flex;
+    justify-content: center;
+}
+
+.carrot img{
+    width: 200px;
+    height: 200px;
+    cursor: pointer;
+    animation: bounce 3s infinite;
+    margin-top: 100px;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: 2;
+    animation-direction: alternate;
+}
+
+.soilContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    
+}
+
+.soil img{
+    width: 200px;
+    height: 100px;
+    background-color: white;
+    cursor: pointer;
+    margin: 10px;
+    position: relative;
+    top: -220px;
+
+}
+
+/* bounce Animation */
+@keyframes bounce{
+    0%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-180px);
+    }
+    100%{
+        transform:translateY(0);
+    }
+}
+
+
+
+
