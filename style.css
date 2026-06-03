@@ -40,6 +40,10 @@ body{
 
 }
 
+#s img{
+    width: 200px;
+}
+
 /* bounce Animation */
 @keyframes bounce{
     0%{
